@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SuivieCash---Epargne</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Styles -->
+ 
+  <link rel="stylesheet" href="epargne.css">
+</head>
+<body>
+
+
+  <!-- LOGO -->
+  <header class="logo" translate="no">
+    
+    <h1>    <i class="fa-solid fa-money-bills"></i>Suivie<span>Cash</span></h1>
+    <i class="fa-solid fa-bars" id="menu"></i>
+  </header>
+<!-- MENU BURGER DROIT -->
+<nav id="menuBurger">
+  <div class="menu-content">
+    <!-- Profil User -->
+    <div class="profil-user">
+      <!-- Tu mettras le profil ici -->
+    </div>
+
+    <!-- Liens de navigation -->
+    <ul class="menu-links">
+      <li><a href="#">Mes Projets</a></li>
+      <li><a href="#">Mon Épargne</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- Bouton Fermer -->
+    <button id="fermerMenu">&times;</button>
+ 
+  </div>
+</nav>
+<script>
+  const btnMenu = document.querySelector('.logo #menu');
+  const menuBurger = document.getElementById('menuBurger');
+  const fermerMenu = document.getElementById('fermerMenu');
+
+  btnMenu.addEventListener('click', () => {
+    menuBurger.classList.add('active');
+  });
+
+  fermerMenu.addEventListener('click', () => {
+    menuBurger.classList.remove('active');
+  });
+</script>
+
+ 
+  
+
+  <!-- SOLDE -->
+ 
+
+  <!-- CONTENU PRINCIPAL -->
+ <section class="hero-carousel">
+  <div class="slides">
+
+    <!-- Slide 1 -->
+    <div class="slide" style="background-image: url('https://tse3.mm.bing.net/th/id/OIP.qtggHDN4LdCX7oidUxKRDwHaE8');">
+      <div class="overlay">
+        <div class="text-box">
+          <h1>Gérez vos épargnes facilement avec nous</h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" style="background-image: url('https://www.cafedupatrimoine.com/wp-content/uploads/2022/09/Epargner.jpg');">
+      <div class="overlay">
+        <div class="text-box">
+          <h1>Épargner devient tellement facile</h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.jxah7tTdxDXgq6OQcmB8IAHaE8');">
+      <div class="overlay">
+        <div class="text-box">
+          <h1>Recensez toutes vos petites aux plus grandes économies</h1>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Boutons -->
+  <button class="prev">&#10094;</button>
+  <button class="next">&#10095;</button>
+
+  <!-- Points -->
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+ 
+<button id="start">Créer une épargne</button>
+<div id="parat">Aucune épargne créée</div>
+<div id="boxCarte"></div>
+
+<!-- Popup création carte -->
+<div id="popupDepot" class="popup">
+  <div class="popup-content">
+    <h2>Créer une épargne</h2>
+
+    <label for="nom">Nom de l'épargne</label>
+    <input type="text" id="nom" placeholder="Nom de l'épargne">
+
+    <div class="popup-actions">
+      <button id="validerDepot">Créer</button>
+      <button id="fermerPopup">Fermer</button>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="popupDepotCarte" class="popup">
+  <div class="popup-content">
+    <h2>Déposer de l'argent</h2>
+    <input type="number" id="montantDepotCarte" placeholder="Montant à déposer">
+    <div id="erreurDepotCarte"></div>
+    <div class="popup-actions">
+      <button id="validerDepotCarte">Valider dépôt</button>
+      <button id="fermerPopupCarte">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="apargne.js"></script>
+</body>
+</html>
